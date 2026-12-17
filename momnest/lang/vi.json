@@ -1,0 +1,20 @@
+{
+    "Unauthenticated.": "Vui lòng đăng nhập để tiếp tục.",
+    "This action is unauthorized.": "Bạn không có quyền thực hiện thao tác này.",
+    "Unauthorized": "Cần đăng nhập",
+    "Forbidden": "Bạn không có quyền truy cập",
+    "Not Found": "Không tìm thấy trang",
+    "Page Expired": "Phiên đã hết hạn. Vui lòng tải lại trang và thử lại.",
+    "CSRF token mismatch.": "Phiên đã hết hạn. Vui lòng tải lại trang và thử lại.",
+    "Too Many Requests": "Có quá nhiều yêu cầu. Vui lòng đợi rồi thử lại.",
+    "Too Many Attempts.": "Bạn đã thử quá nhiều lần. Vui lòng đợi rồi thử lại.",
+    "Method Not Allowed": "Thao tác này không được hỗ trợ",
+    "Server Error": "Đã xảy ra lỗi máy chủ. Vui lòng thử lại sau.",
+    "Service Unavailable": "Dịch vụ đang tạm thời gián đoạn",
+    "Payment Required": "Yêu cầu thanh toán",
+    "Whoops!": "Đã xảy ra lỗi",
+    "Hello!": "Xin chào!",
+    "Regards,": "Trân trọng,",
+    "If you're having trouble clicking the \":actionText\" button, copy and paste the URL below\ninto your web browser:": "Nếu không mở được nút «:actionText», hãy sao chép liên kết bên dưới và dán vào trình duyệt.",
+    "All rights reserved.": "Mọi quyền được bảo lưu."
+}

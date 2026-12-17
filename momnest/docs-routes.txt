@@ -1,0 +1,62 @@
+
+  GET|HEAD  / ........................................................................... home › BrowseController@home
+  GET|HEAD  api/thuc-pham ......................................................... api.foods › BrowseController@foods
+  GET|HEAD  bao-mat .......................................................................................... privacy
+  GET|HEAD  dang-ky ......................................................................................... register
+  POST      dang-ky .................................................................. Auth\AccountController@register
+  GET|HEAD  dang-nhap .......................................................................................... login
+  POST      dang-nhap ................................................................... Auth\AccountController@login
+  POST      dang-xuat ......................................................... logout › Auth\AccountController@logout
+  POST      dat-lai-mat-khau .......................................... password.update › Auth\AccountController@reset
+  GET|HEAD  dat-lai-mat-khau/{token} .............................................. password.reset › routes/web.php:31
+  GET|HEAD  dieu-khoan ......................................................................................... terms
+  GET|HEAD  hanh-trinh/tuan-{week} ................................................ pregnancy.week › routes/web.php:47
+  GET|HEAD  khong-gian ................................................................. workspace › routes/web.php:39
+  GET|HEAD  kien-thuc ........................................................... articles › BrowseController@articles
+  GET|HEAD  kien-thuc/{article} ................................................... article › BrowseController@article
+  GET|HEAD  me ......................................................... mother.dashboard › Mother\DashboardController
+  GET|HEAD  me/anh/{entry} ............................................. mother.photo › Mother\JournalController@photo
+  GET|HEAD  me/bao-cao ....................................................... mother.report › Mother\ReportController
+  POST      me/bua-thuong-dung ........................... mother.saved-meals.store › Mother\SavedMealController@store
+  POST      me/bua-thuong-dung/{entry} ....................... mother.saved-meals.use › Mother\SavedMealController@use
+  DELETE    me/bua-thuong-dung/{entry} ................. mother.saved-meals.delete › Mother\SavedMealController@delete
+  GET|HEAD  me/cai-dat ............................................. mother.settings › Mother\SettingsController@index
+  PUT       me/cai-dat ......................................... mother.settings.save › Mother\SettingsController@save
+  GET|HEAD  me/cu-dong .................................................... mother.kicks › Mother\KickController@index
+  POST      me/cu-dong ............................................ mother.kicks.update › Mother\KickController@update
+  GET|HEAD  me/goi-y ..................................... mother.suggestions › Mother\DashboardController@suggestions
+  GET|HEAD  me/ho-so ................................................. mother.profile › Mother\ProfileController@index
+  POST      me/ho-so ........................................... mother.profile.store › Mother\ProfileController@store
+  PUT       me/ho-so/{profile} ............................... mother.profile.update › Mother\ProfileController@update
+  PATCH     me/ho-so/{profile}/ket-thuc ............................ mother.profile.end › Mother\ProfileController@end
+  GET|HEAD  me/ho-so/{profile}/sua ............................... mother.profile.edit › Mother\ProfileController@edit
+  POST      me/muc-tieu ............................................... mother.goals › Mother\SettingsController@goals
+  POST      me/nhat-ky/hoan-tac-nuoc .......................... mother.water.undo › Mother\JournalController@undoWater
+  POST      me/nhat-ky/sao-chep .................................. mother.journal.copy › Mother\JournalController@copy
+  GET|HEAD  me/nhat-ky/{section} ..................................... mother.journal › Mother\JournalController@index
+  POST      me/nhat-ky/{section} ................................ mother.journal.store › Mother\JournalController@save
+  PUT       me/nhat-ky/{section}/{entry} ....................... mother.journal.update › Mother\JournalController@save
+  DELETE    me/nhat-ky/{section}/{entry} ..................... mother.journal.delete › Mother\JournalController@delete
+  DELETE    me/tai-khoan .................................... mother.account.delete › Mother\SettingsController@delete
+  POST      me/thong-bao/doc .............................. mother.notifications.read › Mother\SettingsController@read
+  GET|HEAD  me/thong-ke ...................................... mother.analytics › Mother\DashboardController@analytics
+  GET|HEAD  me/thuc-pham-da-luu ............................ mother.food.activity › Mother\SettingsController@activity
+  POST      me/thuc-pham/{food}/phan-hoi ................... mother.food.feedback › Mother\SettingsController@feedback
+  POST      me/thuc-pham/{food}/yeu-thich .................. mother.food.favorite › Mother\SettingsController@favorite
+  GET|HEAD  quan-tri ................................................... admin.dashboard › Admin\AdminController@index
+  POST      quan-tri/menus/{entry}/items .................... admin.menus.items.store › Admin\AdminController@menuItem
+  DELETE    quan-tri/menus/{entry}/items/{item} ............ admin.menus.items.delete › Admin\AdminController@menuItem
+  POST      quan-tri/thong-bao ..................................... admin.broadcast › Admin\AdminController@broadcast
+  PATCH     quan-tri/users/{entry}/enabled .................. admin.users.status › Admin\AdminController@accountStatus
+  GET|HEAD  quan-tri/{resource} ...................................... admin.resource › Admin\AdminController@resource
+  POST      quan-tri/{resource} ............................................. admin.store › Admin\AdminController@save
+  PUT       quan-tri/{resource}/{entry} .................................... admin.update › Admin\AdminController@save
+  DELETE    quan-tri/{resource}/{entry} .................................. admin.delete › Admin\AdminController@delete
+  GET|HEAD  quen-mat-khau ........................................................................... password.request
+  POST      quen-mat-khau ......................................... password.email › Auth\AccountController@emailReset
+  GET|HEAD  thuc-pham ................................................................. foods › BrowseController@foods
+  GET|HEAD  thuc-pham/{food} ............................................................ food › BrowseController@food
+  GET|HEAD  tro-ly ............................................................ assistant › BrowseController@assistant
+  GET|POST|HEAD xac-thuc-email/{id?}/{hash?} ....................................................... routes/web.php:37
+
+                                                                                                   Showing [59] routes
